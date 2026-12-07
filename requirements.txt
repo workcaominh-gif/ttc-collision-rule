@@ -1,0 +1,4 @@
+# Versions of the environment used to run the smoke test and render the demo (macOS). Training ran on Colab GPU runtimes; those versions were not recorded (unverified).
+numpy==2.4.6
+opencv-python==5.1.0
+ultralytics   # only needed by src/fcw/ttc.py (the video tool); ttc_rule.py needs numpy only
